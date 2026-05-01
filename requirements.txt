@@ -1,0 +1,22 @@
+# CyberSentinel Requirements
+# All core ML uses scikit-learn (no xgboost/river needed — built-in equivalents used)
+
+flask>=2.0
+flask-cors>=3.0
+scikit-learn>=1.2
+pandas>=1.5
+numpy>=1.23
+matplotlib>=3.5
+plotly>=5.0
+joblib>=1.1
+streamlit>=1.20
+requests>=2.28
+seaborn>=0.12
+
+# Optional: install these for real XGBoost and River ADWIN
+# xgboost>=2.0
+# river>=0.21
+
+# For Jupyter notebook exploration
+# jupyter>=1.0
+# notebook>=6.0

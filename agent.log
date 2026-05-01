@@ -1,0 +1,4 @@
+2026-04-01 23:39:15,880 [AGENT] INFO Agent agent-6650a6c2 initialised  host=Poorvick  server=http://192.168.1.100:5000
+2026-04-01 23:39:16,276 [AGENT] INFO Starting capture on iface=default  report every 30s
+2026-04-01 23:39:45,141 [AGENT] INFO Agent agent-93c95e39 initialised  host=Poorvick  server=http://192.168.1.100:5000
+2026-04-01 23:39:45,546 [AGENT] INFO Starting capture on iface=default  report every 30s

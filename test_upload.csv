@@ -1,0 +1,2 @@
+timestamp,source_ip,dest_ip,source_port,dest_port,protocol,packet_size,flags,flow_duration,flow_bytes,s fwd_packets,bwd_packets,flow_iat_mean,flow_iat_std,flow_iat_max,flow_iat_min,fwd_iat_mean,fwd_iat_std,fwd_iat_max,fwd_iat_min
+2024-03-31T12:00:00Z,192.168.1.100,10.0.0.1,12345,80,TCP,1500,ACK,1200.5,1500000,100,50,10.2,2.1,50.0,1.0,8.5,1.8,40.0,0.5
